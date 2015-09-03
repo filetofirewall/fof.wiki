@@ -1,1 +1,1 @@
-Welcome to the fof wiki!
+Welcome to the Filet-O-Firewall wiki. Please choose your topic from the sidebar on the right.
