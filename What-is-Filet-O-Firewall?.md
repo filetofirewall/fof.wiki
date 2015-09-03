@@ -1,5 +1,3 @@
 CERT/CC VU#361684 a.k.a. “Filet-O-Firewall” is a logic-based vulnerability. As such, the vulnerability does not reside in a specific piece of code. Instead, it is the result of many different attacks combined into one and designed to target the UPnP service on home routers.  This attack could be adapted for many other applications, so one should be aware that many of the strategies used here are not limited to this specific vulnerability.
 
 An attacker that exploits the Filet-O-Firewall vulnerability would be able to expose any/all devices behind a user’s firewall directly to the internet.  The process can be made nearly transparent to the end-user without the user installing or running any application.  The user must simply browse to the attacker's website using an affected browser with JavaScript enabled.
-
-For more detailed information, please see the “[[Technical Details]]” section.
