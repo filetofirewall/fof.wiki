@@ -1,0 +1,3 @@
+| **Disclaimer** |
+| :--------: |
+| This is Proof of Concept (PoC) code for the [CERT/CC VU#361684](https://www.kb.cert.org/vuls/id/361684) a.k.a. “[Filet-O-Firewall](http://www.filet-o-firewall.com/)” vulnerability. The code is intended **only** for educational purposes.  The developer/s assume no liability and decline all responsibility for any misuse or damages caused by the code. This includes using the code for malicious purposes or in any illegal context. |
