@@ -2,4 +2,4 @@ CERT/CC VU#361684 a.k.a. “Filet-O-Firewall” is a logic-based vulnerability. 
 
 An attacker that exploits the Filet-O-Firewall vulnerability would be able to expose any/all devices behind a user’s firewall directly to the internet.  The process can be made nearly transparent to the end-user without the user installing or running any application.  The user must simply browse to the attacker's website using an affected browser with JavaScript enabled.
 
-For additional more detailed information, please see the “[[Technical Details]]” section.
+For more detailed information, please see the “[[Technical Details]]” section.
